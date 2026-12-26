@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="background" x1="52" y1="0" x2="915" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DDF5FF"/>
+      <stop offset="1" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <filter id="shadow" x="30" y="12" width="900" height="522" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+  <path fill="url(#background)" d="M0 0h960v540H0z"/>
+  <circle cx="850" cy="68" r="118" fill="#BAE6FD" fill-opacity=".52"/>
+  <circle cx="82" cy="510" r="134" fill="#C7D2FE" fill-opacity=".52"/>
+  <rect x="61" y="47" width="838" height="448" rx="26" fill="#17345C" fill-opacity=".12" filter="url(#shadow)"/>
+  <rect x="52" y="34" width="856" height="454" rx="24" fill="#fff"/>
+  <path fill="#F8FAFC" d="M52 58a24 24 0 0 1 24-24h808a24 24 0 0 1 24 24v48H52V58Z"/>
+  <circle cx="82" cy="71" r="7" fill="#2563EB"/>
+  <circle cx="105" cy="71" r="7" fill="#38BDF8"/>
+  <circle cx="128" cy="71" r="7" fill="#CBD5E1"/>
+  <text x="164" y="77" fill="#17345C" font-family="Arial,sans-serif" font-size="19" font-weight="700">Brew &amp; Bite OS</text>
+  <rect x="70" y="124" width="170" height="340" rx="16" fill="#F1F6FC"/>
+  <rect x="91" y="150" width="128" height="34" rx="9" fill="#DBEAFE"/>
+  <circle cx="109" cy="167" r="6" fill="#2563EB"/>
+  <rect x="123" y="163" width="73" height="7" rx="3.5" fill="#2563EB"/>
+  <rect x="97" y="211" width="90" height="7" rx="3.5" fill="#CBD5E1"/>
+  <rect x="97" y="239" width="112" height="7" rx="3.5" fill="#CBD5E1"/>
+  <rect x="97" y="267" width="82" height="7" rx="3.5" fill="#CBD5E1"/>
+  <rect x="97" y="295" width="104" height="7" rx="3.5" fill="#CBD5E1"/>
+  <text x="268" y="153" fill="#17345C" font-family="Arial,sans-serif" font-size="20" font-weight="700">Today at a glance</text>
+  <rect x="268" y="174" width="184" height="88" rx="14" fill="#F8FAFC"/>
+  <rect x="468" y="174" width="184" height="88" rx="14" fill="#F8FAFC"/>
+  <rect x="668" y="174" width="208" height="88" rx="14" fill="#F8FAFC"/>
+  <text x="286" y="201" fill="#64748B" font-family="Arial,sans-serif" font-size="12">ORDERS</text>
+  <text x="286" y="238" fill="#17345C" font-family="Arial,sans-serif" font-size="27" font-weight="700">128</text>
+  <text x="486" y="201" fill="#64748B" font-family="Arial,sans-serif" font-size="12">REVENUE</text>
+  <text x="486" y="238" fill="#17345C" font-family="Arial,sans-serif" font-size="25" font-weight="700">$2,840</text>
+  <text x="686" y="201" fill="#64748B" font-family="Arial,sans-serif" font-size="12">ACTIVE TABLES</text>
+  <text x="686" y="238" fill="#17345C" font-family="Arial,sans-serif" font-size="27" font-weight="700">18</text>
+  <rect x="268" y="282" width="608" height="164" rx="14" fill="#F8FAFC"/>
+  <text x="288" y="310" fill="#17345C" font-family="Arial,sans-serif" font-size="14" font-weight="700">Weekly sales</text>
+  <path d="M300 407 365 377l62 12 70-52 67 22 70-44 66 16 70-40" stroke="#2563EB" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  <path d="M300 417h536M300 382h536M300 347h536" stroke="#DCE6F2" stroke-dasharray="4 8"/>
+  <circle cx="634" cy="315" r="6" fill="#38BDF8"/>
+  <rect x="732" y="298" width="96" height="28" rx="14" fill="#DBEAFE"/>
+  <text x="751" y="317" fill="#1D4ED8" font-family="Arial,sans-serif" font-size="11" font-weight="700">THIS WEEK</text>
+</svg>
